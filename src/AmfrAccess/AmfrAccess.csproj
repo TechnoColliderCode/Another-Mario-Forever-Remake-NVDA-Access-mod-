@@ -1,0 +1,22 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <Platforms>x64</Platforms>
+    <PlatformTarget>x64</PlatformTarget>
+    <Nullable>enable</Nullable>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <AssemblyName>AmfrAccess</AssemblyName>
+    <RootNamespace>AmfrAccess</RootNamespace>
+    <InvariantGlobalization>false</InvariantGlobalization>
+    <SatelliteResourceLanguages>en</SatelliteResourceLanguages>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <None Include="lib\nvdaControllerClient.dll" CopyToOutputDirectory="PreserveNewest" Link="nvdaControllerClient.dll" />
+    <None Include="lib\license.txt" CopyToOutputDirectory="PreserveNewest" Link="nvdaControllerClient-license.txt" />
+  </ItemGroup>
+
+</Project>
